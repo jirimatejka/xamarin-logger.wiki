@@ -4,6 +4,7 @@ It is a simple logger for Xamarin.Forms application. You can log any event occur
 
 ## Nuget package
 Easiest way to include CrossSimpleLogger to your app is to download and install NuGet package: 
+https://www.nuget.org/packages/Plugin.SimpleLogger/1.0.0
 
 ## Usage
 
