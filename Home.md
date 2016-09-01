@@ -7,17 +7,19 @@ Easiest way to include CrossSimpleLogger to your app is to download and install 
 
 ## Usage
 
-Before the first use configure the logger. It is an optional step, if you leave it, it will work with default options 
+Before the first use configure the logger. It is an optional step, if you leave it, it will work with default options. Example - use following method to log to files started with mylog, eg. mylog1.log, mylog2.log etc., keeping three log files of max 100 kB size. Warnings and Errors will be logged:
 
     CrossSimpleLogger.Configure("mylog", 3, 100, LogLevel.Warning)
-will log to files started with mylog, eg. mylog1.log, mylog2.log etc., keeping three log files of max 100 kB size. Warnings and Errors will be logged.
+
+
+To log an info message use:
 
     CrossSimpleLogger.Current.Info("Application Started...")
-logs an info message
 
-Then there are Debug, Warning and Error methods to log events.
+Then there are **Debug, Warning** and **Error** methods to log events.
 
 If you need to get the log content use:
+
     CrossSimpleLogger.Current.GetAllLogContent()
 and submit the result to your server, mail to your support email or so. Remember that the oldest events may be deleted on log rollover (number of files kept and their size depends on configuration). 
 
