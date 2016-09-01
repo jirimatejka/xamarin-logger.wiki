@@ -1,0 +1,28 @@
+# CrossSimpleLogger - easy logging for Xamarin.Forms
+
+It is a simple logger for Xamarin.Forms application. You can log any event occuring in your application and save it to isolated storage on a device. Then you can grab the logs and do whatever you need, eg. mail those to support, submit to a server for further analysis or so. 
+
+## Nuget package
+Easiest way to include CrossSimpleLogger to your app is to download and install NuGet package: 
+
+## Usage
+
+Before the first use configure the logger. It is an optional step, if you leave it, it will work with default options 
+
+Example:
+    CrossSimpleLogger.Configure("mylog", 3, 100, LogLevel.Warning)
+will log to files started with mylog, eg. mylog1.log, mylog2.log etc., keeping three log files of max 100 kB size. Warnings and Errors will be logged.
+
+    CrossSimpleLogger.Current.Info("Application Started...")
+logs an info message
+
+Then there are Debug, Warning and Error methods to log events.
+
+If you need to get the log content use:
+    CrossSimpleLogger.Current.GetAllLogContent()
+and submit the result to your server, mail to your support email or so. Remember that the oldest events may be deleted on log rollover (number of files kept and their size depends on configuration). 
+
+You can raise any question to JIRI at jirimatejka.com
+
+
+
