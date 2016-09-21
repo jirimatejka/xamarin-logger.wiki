@@ -10,7 +10,7 @@ https://www.nuget.org/packages/Plugin.SimpleLogger/1.0.0
 
 Before the first use configure the logger. It is an optional step, if you leave it, it will work with default options. Example - use following method to log to files started with mylog, eg. mylog1.log, mylog2.log etc., keeping three log files of max 100 kB size. Warnings and Errors will be logged:
 
-    CrossSimpleLogger.Configure("mylog", 3, 100, LogLevel.Warning)
+    CrossSimpleLogger.Current.Configure("mylog", 3, 100, LogLevel.Warning)
 
 
 To log an info message use:
