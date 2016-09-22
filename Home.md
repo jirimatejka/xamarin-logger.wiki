@@ -24,6 +24,10 @@ If you need to get the log content use:
     CrossSimpleLogger.Current.GetAllLogContent()
 and submit the result to your server, mail to your support email or so. Remember that the oldest events may be deleted on log rollover (number of files kept and their size depends on configuration). 
 
+
+## Limitations
+Currently Android, iOS and Universal Windows Platform are supported. Windows Phone 8.x and Windows Store 8.* apps are not supported (don't plan to implement those soon). 
+
 You can raise any question to JIRI at jirimatejka.com
 
 
